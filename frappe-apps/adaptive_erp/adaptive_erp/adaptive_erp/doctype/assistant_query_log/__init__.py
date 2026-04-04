@@ -1,0 +1,1 @@
+"""Assistant Query Log DocType."""

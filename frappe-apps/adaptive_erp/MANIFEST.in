@@ -1,0 +1,2 @@
+include README.md
+recursive-include adaptive_erp *.json *.py *.txt

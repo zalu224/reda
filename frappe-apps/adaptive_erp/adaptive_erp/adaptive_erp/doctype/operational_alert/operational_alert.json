@@ -1,0 +1,30 @@
+{
+  "doctype": "DocType",
+  "name": "Operational Alert",
+  "module": "Adaptive Erp",
+  "autoname": "hash",
+  "track_changes": 1,
+  "field_order": [
+    "company",
+    "alert_type",
+    "severity",
+    "related_doctype",
+    "related_name",
+    "reason",
+    "recommended_action",
+    "status"
+  ],
+  "fields": [
+    {"fieldname": "company", "fieldtype": "Link", "label": "Company", "options": "Company"},
+    {"fieldname": "alert_type", "fieldtype": "Data", "label": "Alert Type", "reqd": 1},
+    {"fieldname": "severity", "fieldtype": "Select", "label": "Severity", "options": "Low\nMedium\nHigh\nCritical", "reqd": 1},
+    {"fieldname": "related_doctype", "fieldtype": "Data", "label": "Related DocType"},
+    {"fieldname": "related_name", "fieldtype": "Data", "label": "Related Name"},
+    {"fieldname": "reason", "fieldtype": "Long Text", "label": "Reason"},
+    {"fieldname": "recommended_action", "fieldtype": "Long Text", "label": "Recommended Action"},
+    {"fieldname": "status", "fieldtype": "Select", "label": "Status", "options": "Open\nAcknowledged\nResolved", "default": "Open"}
+  ],
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1}
+  ]
+}

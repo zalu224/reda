@@ -1,0 +1,28 @@
+server {
+    listen 80;
+    server_name ${PROXY_SERVER_NAME};
+
+    ${ALLOW_RULES}
+
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_http_version 1.1;
+
+    location / {
+        proxy_pass http://${FRONTEND_UPSTREAM};
+    }
+
+    location /api/assistant/ {
+        proxy_pass http://${ASSISTANT_GATEWAY_UPSTREAM}/api/v1/assistant/;
+    }
+
+    location /health/assistant {
+        proxy_pass http://${ASSISTANT_GATEWAY_UPSTREAM}/health;
+    }
+
+    location /erp/ {
+        proxy_pass http://${ERPNEXT_UPSTREAM}/;
+    }
+}

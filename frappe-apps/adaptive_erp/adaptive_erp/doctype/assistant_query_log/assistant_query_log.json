@@ -1,0 +1,31 @@
+{
+  "doctype": "DocType",
+  "name": "Assistant Query Log",
+  "module": "Adaptive Erp",
+  "autoname": "hash",
+  "field_order": [
+    "company",
+    "channel",
+    "query_text",
+    "intent",
+    "confidence",
+    "entities_json",
+    "sources_json",
+    "response_summary"
+  ],
+  "fields": [
+    {"fieldname": "company", "fieldtype": "Link", "label": "Company", "options": "Company"},
+    {"fieldname": "channel", "fieldtype": "Data", "label": "Channel", "default": "web"},
+    {"fieldname": "query_text", "fieldtype": "Long Text", "label": "Query Text", "reqd": 1},
+    {"fieldname": "intent", "fieldtype": "Data", "label": "Intent"},
+    {"fieldname": "confidence", "fieldtype": "Float", "label": "Confidence"},
+    {"fieldname": "entities_json", "fieldtype": "Long Text", "label": "Entities JSON"},
+    {"fieldname": "sources_json", "fieldtype": "Long Text", "label": "Sources JSON"},
+    {"fieldname": "response_summary", "fieldtype": "Long Text", "label": "Response Summary"}
+  ],
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Areda Executive", "read": 1},
+    {"role": "Areda AR Clerk", "read": 1}
+  ]
+}

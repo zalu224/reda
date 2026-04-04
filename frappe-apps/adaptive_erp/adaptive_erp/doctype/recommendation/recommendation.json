@@ -1,0 +1,37 @@
+{
+  "doctype": "DocType",
+  "name": "Recommendation",
+  "module": "Adaptive Erp",
+  "autoname": "hash",
+  "track_changes": 1,
+  "field_order": [
+    "company",
+    "recommendation_type",
+    "target_doctype",
+    "target_name",
+    "status",
+    "confidence",
+    "policy_mode",
+    "policy_reason",
+    "rationale",
+    "expected_impact"
+  ],
+  "fields": [
+    {"fieldname": "company", "fieldtype": "Link", "label": "Company", "options": "Company"},
+    {"fieldname": "recommendation_type", "fieldtype": "Data", "label": "Recommendation Type", "reqd": 1},
+    {"fieldname": "target_doctype", "fieldtype": "Data", "label": "Target DocType", "reqd": 1},
+    {"fieldname": "target_name", "fieldtype": "Data", "label": "Target Name", "reqd": 1},
+    {"fieldname": "status", "fieldtype": "Select", "label": "Status", "options": "Open\nApproved\nRejected\nExecuted\nExpired", "default": "Open"},
+    {"fieldname": "confidence", "fieldtype": "Float", "label": "Confidence"},
+    {"fieldname": "policy_mode", "fieldtype": "Select", "label": "Policy Mode", "options": "Suggest\nDraft\nAuto-Execute\nForbidden"},
+    {"fieldname": "policy_reason", "fieldtype": "Small Text", "label": "Policy Reason"},
+    {"fieldname": "rationale", "fieldtype": "Long Text", "label": "Rationale"},
+    {"fieldname": "expected_impact", "fieldtype": "Long Text", "label": "Expected Impact"}
+  ],
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Areda AR Clerk", "read": 1},
+    {"role": "Areda Dispatcher", "read": 1},
+    {"role": "Areda Executive", "read": 1}
+  ]
+}

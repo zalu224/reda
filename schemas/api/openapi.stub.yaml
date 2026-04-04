@@ -1,0 +1,23 @@
+openapi: 3.1.0
+info:
+  title: Adaptive ERP Platform API
+  version: 0.1.0
+paths:
+  /api/v1/assistant/query:
+    post:
+      summary: Submit a natural-language business query.
+      responses:
+        "200":
+          description: Successful assistant response.
+  /api/v1/recommendations/evaluate:
+    post:
+      summary: Trigger recommendation evaluation.
+      responses:
+        "200":
+          description: Recommendation accepted for processing.
+  /api/v1/events/ingest:
+    post:
+      summary: Ingest normalized domain event.
+      responses:
+        "202":
+          description: Event accepted.

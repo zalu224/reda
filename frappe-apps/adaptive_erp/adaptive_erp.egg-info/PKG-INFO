@@ -1,0 +1,36 @@
+Metadata-Version: 2.4
+Name: adaptive_erp
+Version: 0.1.0
+Summary: Adaptive ERP custom Frappe app for policies, recommendations, assistant flows, and event capture.
+Author: Adaptive ERP Team
+Author-email: Adaptive ERP Team <engineering@example.com>
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Dynamic: author
+
+# adaptive_erp App
+
+This directory is reserved for the custom Frappe app that will extend ERPNext with:
+- custom DocTypes
+- event hooks
+- assistant-facing APIs
+- recommendation review UI
+- automation policy controls
+- dashboards and admin views
+
+## Planned Modules
+- `adaptive_erp/adaptive_erp/doctype/`
+- `adaptive_erp/adaptive_erp/api/`
+- `adaptive_erp/adaptive_erp/events/`
+- `adaptive_erp/adaptive_erp/policy/`
+- `adaptive_erp/adaptive_erp/recommendations/`
+- `adaptive_erp/adaptive_erp/assistant/`
+
+## First Build Targets
+- Business Objective
+- Automation Policy
+- Recommendation
+- Recommendation Outcome
+- Feedback Signal
+- Operational Alert
+- Assistant Query Log

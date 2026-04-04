@@ -1,0 +1,33 @@
+{
+  "doctype": "DocType",
+  "name": "Automation Policy",
+  "module": "Adaptive Erp",
+  "autoname": "field:policy_name",
+  "track_changes": 1,
+  "field_order": [
+    "policy_name",
+    "company",
+    "domain",
+    "action_type",
+    "mode",
+    "confidence_threshold",
+    "amount_threshold",
+    "approval_role",
+    "active"
+  ],
+  "fields": [
+    {"fieldname": "policy_name", "fieldtype": "Data", "label": "Policy Name", "reqd": 1, "unique": 1},
+    {"fieldname": "company", "fieldtype": "Link", "label": "Company", "options": "Company"},
+    {"fieldname": "domain", "fieldtype": "Data", "label": "Domain", "reqd": 1},
+    {"fieldname": "action_type", "fieldtype": "Data", "label": "Action Type", "reqd": 1},
+    {"fieldname": "mode", "fieldtype": "Select", "label": "Mode", "options": "Suggest\nDraft\nAuto-Execute\nForbidden", "reqd": 1},
+    {"fieldname": "confidence_threshold", "fieldtype": "Float", "label": "Confidence Threshold"},
+    {"fieldname": "amount_threshold", "fieldtype": "Currency", "label": "Amount Threshold"},
+    {"fieldname": "approval_role", "fieldtype": "Link", "label": "Approval Role", "options": "Role"},
+    {"fieldname": "active", "fieldtype": "Check", "label": "Active", "default": "1"}
+  ],
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Areda Executive", "read": 1}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "doctype": "DocType",
+  "name": "External Signal",
+  "module": "Adaptive Erp",
+  "autoname": "hash",
+  "field_order": [
+    "company",
+    "signal_source",
+    "signal_type",
+    "entity_type",
+    "entity_id",
+    "event_time",
+    "freshness_seconds",
+    "payload_json"
+  ],
+  "fields": [
+    {"fieldname": "company", "fieldtype": "Link", "label": "Company", "options": "Company"},
+    {"fieldname": "signal_source", "fieldtype": "Data", "label": "Signal Source", "reqd": 1},
+    {"fieldname": "signal_type", "fieldtype": "Data", "label": "Signal Type", "reqd": 1},
+    {"fieldname": "entity_type", "fieldtype": "Data", "label": "Entity Type", "reqd": 1},
+    {"fieldname": "entity_id", "fieldtype": "Data", "label": "Entity ID", "reqd": 1},
+    {"fieldname": "event_time", "fieldtype": "Datetime", "label": "Event Time"},
+    {"fieldname": "freshness_seconds", "fieldtype": "Int", "label": "Freshness Seconds"},
+    {"fieldname": "payload_json", "fieldtype": "Long Text", "label": "Payload JSON"}
+  ],
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "doctype": "DocType",
+  "name": "Outbox Event",
+  "module": "Adaptive Erp",
+  "autoname": "hash",
+  "track_changes": 1,
+  "field_order": [
+    "event_type",
+    "source_system",
+    "entity_doctype",
+    "entity_name",
+    "company",
+    "occurred_at",
+    "processing_status",
+    "retry_count",
+    "payload_json"
+  ],
+  "fields": [
+    {"fieldname": "event_type", "fieldtype": "Data", "label": "Event Type", "reqd": 1},
+    {"fieldname": "source_system", "fieldtype": "Data", "label": "Source System", "reqd": 1},
+    {"fieldname": "entity_doctype", "fieldtype": "Data", "label": "Entity DocType", "reqd": 1},
+    {"fieldname": "entity_name", "fieldtype": "Data", "label": "Entity Name", "reqd": 1},
+    {"fieldname": "company", "fieldtype": "Link", "label": "Company", "options": "Company"},
+    {"fieldname": "occurred_at", "fieldtype": "Datetime", "label": "Occurred At", "reqd": 1},
+    {"fieldname": "processing_status", "fieldtype": "Select", "label": "Processing Status", "options": "Queued\nProcessed\nFailed", "default": "Queued"},
+    {"fieldname": "retry_count", "fieldtype": "Int", "label": "Retry Count", "default": "0"},
+    {"fieldname": "payload_json", "fieldtype": "Long Text", "label": "Payload JSON"}
+  ],
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1}
+  ]
+}

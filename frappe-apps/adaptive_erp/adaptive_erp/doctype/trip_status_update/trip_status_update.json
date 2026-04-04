@@ -1,0 +1,38 @@
+{
+  "doctype": "DocType",
+  "name": "Trip Status Update",
+  "module": "Adaptive Erp",
+  "autoname": "hash",
+  "track_changes": 1,
+  "field_order": [
+    "company",
+    "vehicle_id",
+    "delivery_trip",
+    "status",
+    "location_text",
+    "next_stop",
+    "eta",
+    "delay_reason",
+    "update_source",
+    "event_time",
+    "notes"
+  ],
+  "fields": [
+    {"fieldname": "company", "fieldtype": "Link", "label": "Company", "options": "Company"},
+    {"fieldname": "vehicle_id", "fieldtype": "Data", "label": "Vehicle ID", "reqd": 1},
+    {"fieldname": "delivery_trip", "fieldtype": "Link", "label": "Delivery Trip", "options": "Delivery Trip"},
+    {"fieldname": "status", "fieldtype": "Select", "label": "Status", "options": "Planned\nDispatched\nIn Transit\nAt Stop\nDelayed\nCompleted", "reqd": 1},
+    {"fieldname": "location_text", "fieldtype": "Data", "label": "Location Text"},
+    {"fieldname": "next_stop", "fieldtype": "Data", "label": "Next Stop"},
+    {"fieldname": "eta", "fieldtype": "Datetime", "label": "ETA"},
+    {"fieldname": "delay_reason", "fieldtype": "Small Text", "label": "Delay Reason"},
+    {"fieldname": "update_source", "fieldtype": "Select", "label": "Update Source", "options": "Manual\nTelematics\nCarrier API", "default": "Manual"},
+    {"fieldname": "event_time", "fieldtype": "Datetime", "label": "Event Time", "reqd": 1},
+    {"fieldname": "notes", "fieldtype": "Long Text", "label": "Notes"}
+  ],
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Areda Dispatcher", "read": 1, "write": 1, "create": 1},
+    {"role": "Areda Executive", "read": 1}
+  ]
+}

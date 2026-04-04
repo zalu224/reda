@@ -1,0 +1,66 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+:root {
+  --background: #09101a;
+  --background-2: #111d2d;
+  --panel: rgba(11, 20, 33, 0.74);
+  --panel-strong: rgba(17, 30, 48, 0.98);
+  --foreground: #eef6ff;
+  --foreground-muted: #94a8be;
+  --accent: #ff7a18;
+  --accent-foreground: #fff7ef;
+  --success: #42d392;
+  --warning: #ffb454;
+  --danger: #ff6b6b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "IBM Plex Sans", sans-serif;
+  color: var(--foreground);
+  background:
+    radial-gradient(circle at top left, rgba(255, 122, 24, 0.18), transparent 30%),
+    radial-gradient(circle at top right, rgba(66, 211, 146, 0.14), transparent 24%),
+    linear-gradient(160deg, var(--background), var(--background-2));
+}
+
+h1, h2, h3, h4 {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.grid-shell {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.hero-glow {
+  position: relative;
+}
+
+.hero-glow::after {
+  content: "";
+  position: absolute;
+  inset: -2rem 20% auto -2rem;
+  height: 12rem;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(255, 122, 24, 0.35), transparent 65%);
+  filter: blur(28px);
+  pointer-events: none;
+}
+
+.status-dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 9999px;
+}

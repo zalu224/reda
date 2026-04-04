@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adaptive_erp"
+version = "0.1.0"
+description = "Adaptive ERP custom Frappe app for policies, recommendations, assistant flows, and event capture."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Adaptive ERP Team", email = "engineering@example.com" }
+]
+dependencies = []
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["adaptive_erp*"]

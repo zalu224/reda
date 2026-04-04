@@ -1,0 +1,1 @@
+"""Assistant gateway service package."""
